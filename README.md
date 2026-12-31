@@ -15,6 +15,10 @@
 공식 주소는 **https://jellyfit.kr/** 입니다(가비아에서 구매, 가비아 네임서버 사용). 저장소의 `CNAME` 파일과 GitHub **Settings → Pages → Custom domain**으로 연결되어 있습니다. 기존 간판 QR 주소 **https://inchul27-fit.github.io/jelly-fit/** 은 GitHub가 새 주소로 자동 연결하므로, 저장소 이름(`jelly-fit`)과 GitHub 소유자(`inchul27-fit`)를 바꾸거나 GitHub Pages를 끄면 기존 QR이 깨집니다. 새로 인쇄하는 QR은 `https://jellyfit.kr/`로 만듭니다. 도메인 자동 연장을 유지합니다. `main` 브랜치 루트의 파일을 수정하면 GitHub Pages가 같은 주소로 배포합니다. `style.css`나 `site.js`를 수정할 때는 `index.html`의 `?v=...` 버전도 갱신합니다.
 
 
+## 헬스장 이용수칙
+
+**https://jellyfit.kr/guide/** 는 헬스장 이용수칙 페이지입니다(`guide/index.html`, `guide/guide.css`). 센터 안내문과 같은 문구를 글자로 옮겼으므로, 안내문을 바꾸면 이 페이지도 같은 글자로 고칩니다. 이용시간을 바꿀 때는 메인 페이지 센터 정보·JSON-LD와 함께 고칩니다. 사이트맵에 포함되어 있어 검색에도 노출됩니다.
+
 ## PT 회원 자료 단축 주소
 
 **https://jellyfit.kr/pt_guide** 는 PT 회원용 노션 자료로 바로 넘겨주는 주소입니다(`pt_guide/index.html`). 광고가 붙는 외부 단축 주소 대신 회원에게 이 주소를 안내합니다. 노션 주소가 바뀌면 `pt_guide/index.html` 안의 노션 주소 세 곳을 함께 고칩니다. 검색 결과에는 나오지 않게(`noindex`) 했고 사이트맵에도 넣지 않습니다. GA4 페이지 조회로 열람 수를 볼 수 있습니다(페이지 제목 "젤리핏 PT 회원 자료").

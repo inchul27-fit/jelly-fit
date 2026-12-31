@@ -1,0 +1,21 @@
+.rules-head { padding: 26px 0 16px; border-bottom: 3px solid var(--ink); }
+.rules-title { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.rules-brand { margin: 0; font: 900 clamp(20px, 6vw, 26px)/1 system-ui, sans-serif; letter-spacing: -.01em; }
+.rules-head h1 { margin: 6px 0 0; font-size: clamp(28px, 8.2vw, 40px); white-space: nowrap; line-height: 1.15; letter-spacing: -.06em; }
+.rules-tagline { margin: 12px 0 0; color: var(--muted); font-size: 13.5px; letter-spacing: -.035em; }
+.rules-head img { flex: none; width: clamp(92px, 25vw, 124px); height: auto; mix-blend-mode: multiply; }
+
+.rules { margin: 0; padding: 0; list-style: none; counter-reset: rule; }
+.rules li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 13px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); counter-increment: rule; }
+.rules li::before { content: counter(rule); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: var(--yellow); background: var(--ink); font: 900 17px/1 system-ui, sans-serif; }
+.rules p { margin: 0; font-size: 15.5px; font-weight: 700; line-height: 1.55; letter-spacing: -.04em; }
+
+.rules-hours { margin-top: 18px; padding: 16px 16px 15px; color: var(--white); background: var(--ink); border-radius: 14px; }
+.rules-hours p { margin: 0; font-size: 13.5px; line-height: 1.6; letter-spacing: -.035em; }
+.rules-hours .rules-hours-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 9px; margin-bottom: 10px; font-size: 15px; }
+.rules-hours strong { color: var(--yellow); }
+.rules-chip { padding: 3px 10px; color: var(--ink); background: var(--yellow); border-radius: 999px; font-size: 12.5px; font-weight: 800; }
+
+.rules-home { margin-top: 18px; }
+.rules-home svg { width: 23px; height: 23px; }
+.rules-page footer { margin-top: 24px; }
